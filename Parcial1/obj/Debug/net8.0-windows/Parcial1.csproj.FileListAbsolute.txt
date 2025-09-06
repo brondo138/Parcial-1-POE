@@ -1,0 +1,16 @@
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\bin\Debug\net8.0-windows\Parcial1.exe
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\bin\Debug\net8.0-windows\Parcial1.deps.json
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\bin\Debug\net8.0-windows\Parcial1.runtimeconfig.json
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\bin\Debug\net8.0-windows\Parcial1.dll
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\bin\Debug\net8.0-windows\Parcial1.pdb
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.frmReservas.resources
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.csproj.GenerateResource.cache
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.GeneratedMSBuildEditorConfig.editorconfig
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.AssemblyInfoInputs.cache
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.AssemblyInfo.cs
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.csproj.CoreCompileInputs.cache
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.dll
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\refint\Parcial1.dll
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.pdb
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\Parcial1.genruntimeconfig.cache
+E:\cosas\Univo\POE\Parcial\Parcial 1\Parcial1\obj\Debug\net8.0-windows\ref\Parcial1.dll

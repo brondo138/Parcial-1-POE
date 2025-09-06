@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33791E2E-2F7D-408D-858B-8729C7ECCC90}|Parcial1.csproj|e:\\cosas\\univo\\poe\\parcial\\parcial 1\\parcial1\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33791E2E-2F7D-408D-858B-8729C7ECCC90}|Parcial1.csproj|solutionrelative:frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33791E2E-2F7D-408D-858B-8729C7ECCC90}|Parcial1.csproj|E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{33791E2E-2F7D-408D-858B-8729C7ECCC90}|Parcial1.csproj|solutionrelative:frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmReservas.cs",
+              "DocumentMoniker": "E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\frmReservas.cs",
+              "RelativeDocumentMoniker": "frmReservas.cs",
+              "ToolTip": "E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\frmReservas.cs",
+              "RelativeToolTip": "frmReservas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:42:33.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmReservas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\frmReservas.cs",
+              "RelativeDocumentMoniker": "frmReservas.cs",
+              "ToolTip": "E:\\cosas\\Univo\\POE\\Parcial\\Parcial 1\\Parcial1\\frmReservas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmReservas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:15:26.286Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
