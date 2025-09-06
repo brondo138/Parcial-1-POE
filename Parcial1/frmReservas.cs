@@ -1,5 +1,5 @@
 /*
-Autor: Alex Francisco Lovos Argueta
+Autor: Alex Francisco Lovos Argueta (u20241471)
 Autoevaluación: 10/10
 Descripción: Parcial 1
 Motivo: Cumplo todas las indicaciones (Validaciones, DataGridView e hice el bonus extra). 
